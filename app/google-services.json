@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "546400757813",
+    "project_id": "radar-a6345",
+    "storage_bucket": "radar-a6345.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:546400757813:android:7e942b5b47e15fdac9697c",
+        "android_client_info": {
+          "package_name": "com.example.radarconloginbd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjY0TL-YaaNA5FjK4R8Ma9g1gRcWJGAes"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
